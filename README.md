@@ -27,6 +27,16 @@ This prompt was kept fairly simple, because after producing the original noteboo
 >
 > Please resolve this for me, and make any other necessary changes to ensure that the entire notebook runs. Thank you!
 
+After this prompt, the code was functional. I now wanted to turn this project into a finished product:
+
+> Will you please go through the notebook and add more commentary. In particular, please add:
+>
+> - the formula for the CAPM accompanied by an explanation of all of the variables infolved
+> - some intuition for the interpretation of \betas and explanation of how they are computed
+> - comments throughout each cell of the code
+>
+> Please add such commentary in Markdown cells that are dispersed throughout the notebook. Thank you!
+
 I really enjoy prompt writing, so I'll highlight a few of the intentional aspects that went into constructing these prompts:
 - Use of "hello" and "good morning" and "thank you:" I've read a [few articles](https://sloanreview.mit.edu/article/three-things-to-know-about-prompting-llms/) that have demonstrated that being kind in prompts can yield better results.
 - Use of structure (bullets and ``block comments``): a classic [prompt engineering](https://www.promptingguide.ai/introduction/basics) technique- adding syntactic structure helps to clarify the different components of the desired output
@@ -35,6 +45,9 @@ I really enjoy prompt writing, so I'll highlight a few of the intentional aspect
 
 
 # Reflection
+It was very hepful for me to be able to associate specefic companies and numbers with the theory we've been studying.
 
 # LLM Output
-You will find the original output from ChatGPT 5 Thinking in ```CAPM_INtuition_Notebook.ipynb.``` You'll see that this code is not entirely functional. With the help of GitHub Copilot, I revised the output to 
+You will find the original output from ChatGPT 5 Thinking in ```CAPM_INtuition_Notebook.ipynb```. You'll see that this code is not entirely functional.
+
+With the help of GitHub Copilot, I revised the output and produced ```CAPM_Intuition_Notebook_Revised.ipynb```.
