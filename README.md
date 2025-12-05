@@ -45,9 +45,13 @@ I really enjoy prompt writing, so I'll highlight a few of the intentional aspect
 
 
 # Reflection
-It was very hepful for me to be able to associate specefic companies and numbers with the theory we've been studying.
+It was very hepful for me to be able to associate specefic companies and numbers with the theory we've been studying. Furthermore, I find the way that the outputs of LLMs explain concepts really helps me to understand what is going on. In particular, the explanation of $\beta$ was very clear to me- the division for different numerical values of $\beta$ and their corresponding financial interpretations.
+
+Furthermore, the explanations for why these *particular stocks* outperformed the CAPM was very helpful in building intuition. Reminds me of what George Box said:
+
+> Essentially, all models are wrong, but some are useful.
 
 # LLM Output
-You will find the original output from ChatGPT 5 Thinking in ```CAPM_INtuition_Notebook.ipynb```. You'll see that this code is not entirely functional.
+You will find the original output from ChatGPT 5 Thinking in ```CAPM_Intuition_Notebook.ipynb```. You'll see that this code is not entirely functional.
 
 With the help of GitHub Copilot, I revised the output and produced ```CAPM_Intuition_Notebook_Revised.ipynb```.
